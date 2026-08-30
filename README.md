@@ -24,7 +24,7 @@ I enjoy learning new technologies, building things, and improving my problem-sol
 
 * 🚀 Smart India Hackathon — Team Leader
 * 🏐 Volleyball — Team Captain
-* 🎨 Designed posters for college events using PowerPoint
+* 🎨 Designed posters for college events using Canva and PowerPoint
 * 📊 Created and presented presentations on topics like Cyber Security and AI in College Automation
 
 ## 🎯 Goals
