@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there, I'm Gourav 👋
 
-<!--
-**gouravbhandari2007/gouravbhandari2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **BSCA Student | Aspiring Software Developer**
 
-Here are some ideas to get you started:
+I'm currently pursuing a **Bachelor Science of Computer Application (BSCA)** and exploring the world of programming and web development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new technologies, building things, and improving my problem-solving skills through practical work and projects.
+
+## 💻 Skills
+
+* **Programming:** C, C++
+* **Web Development:** HTML, CSS, JavaScript
+* **Tools:** Git, GitHub
+* **Currently Learning:** Python, DBMS, Software Engineering
+
+## 🚀 Currently
+
+* 📚 Learning Python and DBMS as part of my Semester 3 coursework
+* 💻 Improving my Git and GitHub skills
+* 🚀 Preparing for **Smart India Hackathon (SIH)** as a Team Leader
+* 🛠️ Planning to build and publish my first personal projects
+
+## 🏆 College Activities
+
+* 🚀 Smart India Hackathon — Team Leader
+* 🏐 Volleyball — Team Captain
+* 🎨 Designed posters for college events using PowerPoint
+* 📊 Created and presented presentations on topics like Cyber Security and AI in College Automation
+
+## 🎯 Goals
+
+My goal is to continuously improve my programming skills, build real-world projects, gain practical experience, and eventually start working as a software developer.
+
+---
+
+### 🌱 Learning • Building • Improving
